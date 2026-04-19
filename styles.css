@@ -189,6 +189,15 @@ body {
 }
 .stop-actions a:hover { background: var(--accent); color: #fff; }
 
+/* Loader */
+.loader {
+  position: fixed; top: 84px; left: 50%; transform: translateX(-50%);
+  z-index: 2000; padding: 9px 16px;
+  background: #fff; border: 1px solid var(--line); border-radius: 999px;
+  font-size: 13px; box-shadow: var(--shadow); color: var(--ink-2);
+}
+.loader-err { border-color: var(--accent-2); color: var(--accent-2); }
+
 /* Responsive */
 @media (max-width: 900px) {
   .layout { grid-template-columns: 1fr; height: auto; }
